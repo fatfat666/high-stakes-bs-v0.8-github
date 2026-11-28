@@ -36,6 +36,7 @@
                     </svg>
                     <span id="menu-audio-label">AUDIO: ON</span>
                 </button>
+
             </div>
 
             <!-- Main Logo Title -->
@@ -60,27 +61,47 @@
                         <div class="text-[11px] font-mono-tech text-white mt-0.5">$35,000 Funds • 4 Hearts</div>
                         <div class="text-[10px] text-slate-400 mt-1">Forgiving rival scaling & extra integrity buffer.</div>
                     </button>
+
                     <button data-diff="pro" class="diff-btn p-3 rounded-xl border text-left transition bg-cyan-500/15 border-cyan-400">
                         <div class="text-xs font-extrabold text-cyan-300 uppercase">Pro Division</div>
                         <div class="text-[11px] font-mono-tech text-white mt-0.5">$25,000 Funds • 3 Hearts</div>
                         <div class="text-[10px] text-slate-400 mt-1">Standard Cyber-League rules & balanced heat.</div>
                     </button>
+
                     <button data-diff="underground" class="diff-btn p-3 rounded-xl border text-left transition bg-slate-900 border-slate-800 hover:border-rose-500/50">
                         <div class="text-xs font-extrabold text-rose-400 uppercase">High-Stakes Underground</div>
                         <div class="text-[11px] font-mono-tech text-white mt-0.5">$18,000 Funds • 2 Hearts</div>
                         <div class="text-[10px] text-slate-400 mt-1">Fog of War, ruthless cheaters & huge bounties.</div>
                     </button>
+
                 </div>
             </div>
 
             <!-- Primary Action Buttons -->
-            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
                 <button id="btn-start-season" class="py-3.5 px-5 rounded-xl bg-gradient-to-r from-cyan-500 to-blue-600 hover:from-cyan-400 hover:to-blue-500 text-slate-950 font-extrabold text-sm uppercase tracking-wider shadow-lg flex items-center justify-center gap-2 transition">
                     <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
                         <polygon points="5 3 19 12 5 21 5 3"></polygon>
                     </svg>
                     <span>START NEW SEASON</span>
                 </button>
+
+                <button id="btn-focus-enemy" class="py-3.5 px-5 rounded-xl bg-green-700 hover:bg-green-600 text-slate-950 font-bold text-sm uppercase tracking-wider shadow-md flex items-center justify-center gap-2 transition">
+                    <span>FOCUS ENEMY</span>
+                </button>
+                <button id="btn-focus-base" class="py-3.5 px-5 rounded-xl bg-indigo-700 hover:bg-indigo-600 text-slate-950 font-bold text-sm uppercase tracking-wider shadow-md flex items-center justify-center gap-2 transition">
+                    <span>FOCUS BASE</span>
+                </button>
+                <button id="btn-focus-tower" class="py-3.5 px-5 rounded-xl bg-orange-700 hover:bg-orange-600 text-slate-950 font-bold text-sm uppercase tracking-wider shadow-md flex items-center justify-center gap-2 transition">
+                    <span>FOCUS TOWER</span>
+                </button>
+                <button id="btn-focus-boss" class="py-3.5 px-5 rounded-xl bg-red-700 hover:bg-red-600 text-slate-950 font-bold text-sm uppercase tracking-wider shadow-md flex items-center justify-center gap-2 transition">
+                    <span>FOCUS BOSS</span>
+                </button>
+                <button id="btn-heal-unit" class="py-3.5 px-5 rounded-xl bg-blue-700 hover:bg-blue-600 text-slate-950 font-bold text-sm uppercase tracking-wider shadow-md flex items-center justify-center gap-2 transition">
+                    <span>HEAL UNIT</span>
+                </button>
+
                 <button id="btn-menu-rules" class="py-3.5 px-5 rounded-xl bg-slate-900 hover:bg-slate-800 border border-slate-700 hover:border-cyan-400/50 text-cyan-300 font-extrabold text-sm uppercase tracking-wider flex items-center justify-center gap-2 transition">
                     <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
                         <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path>
@@ -168,6 +189,7 @@
                 <button id="btn-select-all" class="px-2 py-1 rounded bg-cyan-500/15 hover:bg-cyan-500/25 border border-cyan-500/40 text-[10px] font-mono-tech font-bold text-cyan-300 transition">
                     ALL [ESC]
                 </button>
+
             </div>
 
             <!-- SQUAD CARDS CONTAINER -->
@@ -183,15 +205,19 @@
                     <button data-stance="ATTACK" class="stance-btn px-2 py-1.5 rounded border text-xs font-bold font-mono-tech flex items-center justify-between transition">
                         <span>ATTACK</span><span class="text-[10px] opacity-75">[Q]</span>
                     </button>
+
                     <button data-stance="PUSH" class="stance-btn px-2 py-1.5 rounded border text-xs font-bold font-mono-tech flex items-center justify-between transition">
                         <span>PUSH</span><span class="text-[10px] opacity-75">[W]</span>
                     </button>
+
                     <button data-stance="HOLD" class="stance-btn px-2 py-1.5 rounded border text-xs font-bold font-mono-tech flex items-center justify-between transition">
                         <span>HOLD</span><span class="text-[10px] opacity-75">[E]</span>
                     </button>
+
                     <button data-stance="RETREAT" class="stance-btn px-2 py-1.5 rounded border text-xs font-bold font-mono-tech flex items-center justify-between transition">
                         <span>RETREAT</span><span class="text-[10px] opacity-75">[R]</span>
                     </button>
+
                 </div>
             </div>
 
@@ -233,6 +259,7 @@
                     <button id="btn-pause-match" class="px-2.5 py-1.5 rounded-lg bg-slate-800 hover:bg-slate-700 border border-slate-600 text-[10px] font-bold text-cyan-300 transition" title="Pause Match [P]">
                         PAUSE [P]
                     </button>
+
                     <div class="text-center">
                         <div class="text-[9px] text-rose-400">RIVAL SCORE</div>
                         <div id="score-enemy" class="text-base font-extrabold text-white">0</div>
@@ -279,6 +306,7 @@
                     <button id="btn-floating-all" class="text-[10px] font-mono-tech bg-cyan-500 text-slate-950 font-bold px-2 py-0.5 rounded-full hover:bg-cyan-400">
                         ALL SQUAD [ESC]
                     </button>
+
                 </div>
 
                 <!-- MANUAL PAUSE OVERLAY -->
@@ -288,6 +316,7 @@
                     <button id="btn-resume-pause" class="mt-4 px-5 py-2 rounded-lg bg-cyan-500 hover:bg-cyan-400 text-slate-950 font-extrabold text-xs uppercase tracking-wider shadow-lg transition">
                         Resume Match [P]
                     </button>
+
                 </div>
 
                 <!-- TIMEOUT FREEZE OVERLAY -->
@@ -303,6 +332,7 @@
                     <button id="btn-resume-timeout" class="mt-4 px-5 py-2 rounded-lg bg-amber-500 hover:bg-amber-400 text-slate-950 font-extrabold text-xs uppercase tracking-wider shadow-lg transition">
                         Resume Match
                     </button>
+
                 </div>
 
                 <!-- COUNTER-AUDIT DEFENSE EVENT OVERLAY (100% SUSPICION QTE) -->
@@ -318,9 +348,11 @@
                         <button id="btn-wipe-logs" class="px-6 py-3 rounded-xl bg-rose-600 hover:bg-rose-500 active:scale-95 text-white font-extrabold text-sm uppercase tracking-wider shadow-xl border border-rose-300 transition">
                             WIPE LOGS [SPACE / CLICK]
                         </button>
+
                         <button id="btn-bribe-audit" class="px-4 py-3 rounded-xl bg-slate-900 hover:bg-slate-800 border border-amber-400/60 text-amber-300 font-mono-tech font-bold text-xs transition">
                             EMERGENCY SCRAMBLE ($5,000 + 1 TIMEOUT)
                         </button>
+
                     </div>
                 </div>
             </div>
@@ -334,6 +366,7 @@
                         <button id="btn-inspect-deck" type="button" class="text-[10px] font-mono-tech px-2 py-0.5 rounded bg-slate-800 hover:bg-slate-700 border border-slate-700 text-slate-300 transition">
                             DECK (<span id="deck-pile-count">4</span>)
                         </button>
+
                     </div>
                     <div class="flex items-center gap-2 text-[11px] font-mono-tech text-slate-400">
                         <span>NEXT CARD REGEN</span>
@@ -537,9 +570,11 @@
                 <button id="btn-gameover-menu" class="py-3 rounded-xl bg-slate-800 hover:bg-slate-700 text-slate-200 font-extrabold text-xs uppercase tracking-wider transition">
                     Main Menu
                 </button>
+
                 <button id="btn-restart-game" class="py-3 rounded-xl bg-cyan-500 hover:bg-cyan-400 text-slate-950 font-extrabold text-xs uppercase tracking-wider transition">
                     New Season
                 </button>
+
             </div>
         </div>
     </div>
